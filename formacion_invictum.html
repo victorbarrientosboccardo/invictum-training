@@ -120,9 +120,32 @@ section.blq{padding:clamp(4rem,8vw,6.5rem) 0}
 .contacto{margin-top:2.4rem;font-size:.9rem}
 .contacto b{color:var(--navy);font-weight:500}
 
-/* FOOTER */
-footer{background:var(--navy);border-top:2px solid var(--oro);padding:2rem 0;color:var(--crema65);font-size:.75rem;letter-spacing:.08em}
-.foot-in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+</style>
+<style>
+/* Pie estándar Invictum v1 · sin versión visible · sin WhatsApp */
+.iv-foot{--navy:#0d1b2a;--fg:#e9edf2;--mut:#9aa7b5;--line:#24384d;font-family:'DM Sans',system-ui,sans-serif;line-height:1.55}
+.iv-foot .cta{background:var(--s-bg);color:#14202e;padding:2.4rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}
+.iv-foot .cta h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.1;margin:0;max-width:22ch}
+.iv-foot .cta p{margin:.4rem 0 0;font-size:.9rem;color:#46515c}
+.iv-foot .btn{background:var(--s-btn);color:var(--s-on);padding:.8rem 1.3rem;border-radius:3px;font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.iv-foot footer.ft{background:var(--navy);color:var(--fg);border-top:3px solid var(--s-acc);font-size:.84rem}
+.iv-foot .ft-in{padding:2.2rem 1.5rem 1.4rem;max-width:1200px;margin:0 auto}
+.iv-foot .ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1.1fr 1.2fr;gap:2rem}
+.iv-foot .ft-grid>*{min-width:0}
+.iv-foot .logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:600;display:flex;align-items:center;gap:.55rem;margin:0 0 .6rem}
+.iv-foot .logo svg{width:1.5rem;height:1.5rem;flex:none}
+.iv-foot .tag{color:var(--mut);max-width:30ch;margin:0}
+.iv-foot h3{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:0 0 .8rem;font-weight:700}
+.iv-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.iv-foot a{color:var(--fg);text-decoration:none}
+.iv-foot a:hover,.iv-foot a:focus-visible{text-decoration:underline;text-decoration-color:var(--s-acc);text-underline-offset:4px}
+.iv-foot .here{color:var(--mut)}.iv-foot .here b{font-weight:500;color:var(--fg)}
+.iv-foot .here small{display:inline-block;margin-left:.4rem;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--s-acc);border:1px solid var(--s-acc);padding:0 .3rem;border-radius:2px}
+.iv-foot .disc{border-top:1px solid var(--line);margin:1.8rem 0 0;padding-top:1rem;color:var(--mut);font-size:.76rem;max-width:90ch}
+.iv-foot .legal{border-top:1px solid var(--line);margin-top:1rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem;font-size:.76rem;color:var(--mut)}
+.iv-foot .legal nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}.iv-foot .legal a{color:var(--mut)}
+@media(max-width:860px){.iv-foot .ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.iv-foot .ft-grid{grid-template-columns:1fr}.iv-foot .cta{padding:1.8rem 1rem}.iv-foot .ft-in{padding-inline:1rem}}
 </style>
 </head>
 <body>
@@ -269,7 +292,7 @@ footer{background:var(--navy);border-top:2px solid var(--oro);padding:2rem 0;col
   </div>
 </section>
 
-<section class="blq" style="padding-top:0">
+<section class="blq" id="programa" style="padding-top:0">
   <div class="wrap">
     <div class="diplo rev">
       <div>
@@ -290,7 +313,7 @@ footer{background:var(--navy);border-top:2px solid var(--oro);padding:2rem 0;col
 
 <section class="blq" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" id="incluye">
       <p class="eyebrow">Qué incluye cada curso</p>
       <h2>El curso termina. <em class="it">El conocimiento se queda.</em></h2>
     </div>
@@ -325,20 +348,89 @@ footer{background:var(--navy);border-top:2px solid var(--oro);padding:2rem 0;col
     <h2>Formemos a su equipo <em style="color:var(--oro700);font-style:italic">con el autor.</em></h2>
     <p style="max-width:54ch">Cursos InCompany en su faena u oficinas, con franquicia SENCE, cotizados por evento. Modalidad abierta a través del canal universitario según calendario.</p>
     <div class="btns">
-      <a class="btn btn-rojo" href="mailto:victor.barrientos.boccardo@gmail.com?subject=Cotización curso InCompany">Cotizar curso InCompany</a>
-      <a class="btn btn-oro" href="https://wa.me/56965945170">Escribir por WhatsApp</a>
+      <a class="btn btn-rojo" href="mailto:contacto@invictum.cl?subject=Cotización curso InCompany">Cotizar curso InCompany</a>
     </div>
-    <p class="contacto"><b>Víctor Barrientos Boccardo</b> · Mgtr. PUCV &amp; USM · Ing. U. de Chile<br>victor.barrientos.boccardo@gmail.com · +56 965 945 170</p>
+    <p class="contacto"><b>Víctor Barrientos Boccardo</b> · Mg. PUCV &amp; USM · Ing. U. de Chile<br>contacto@invictum.cl · +56 9 6594 5170</p>
   </div>
 </section>
 
-<footer>
-  <div class="wrap foot-in">
-    <span>INVICTUM SPA · CONSULTORÍA · PUBLICACIONES · FORMACIÓN</span>
-    <span>ECOSISTEMA: INVICTUM · MANTEWORK · FATALITYCHECK</span>
-    <span>WWW.INVICTUM.CL</span>
-  </div>
+<div class="iv-foot" style="--s-bg:#efe9df;--s-acc:#b8975a;--s-btn:#c8102e;--s-on:#ffffff">
+<footer class="ft">
+<div class="ft-in">
+<div class="ft-grid">
+<div>
+<p class="logo">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path d="M12 2 22 12 12 22 2 12Z" fill="#b8975a"/>
+<path d="M12 7 17 12 12 17 7 12Z" fill="#0d1b2a"/>
+</svg>Invictum Training</p>
+<p class="tag">Formación técnica minera dictada por el autor de la bibliografía.</p>
+</div>
+<div>
+<h3>Este sitio</h3>
+<ul>
+<li>
+<a href="#cursos">Los 5 cursos</a>
+</li>
+<li>
+<a href="#programa">Programa de especialización</a>
+</li>
+<li>
+<a href="#incluye">Qué incluye</a>
+</li>
+<li>
+<a href="#contacto">Relator</a>
+</li>
+</ul>
+</div>
+<div>
+<h3>Ecosistema Invictum</h3>
+<ul>
+<li>
+<a href="https://www.invictum.cl" target="_blank" rel="noopener">Invictum SPA</a>
+</li>
+<li class="here">
+<b>Invictum Training</b>
+<small>Estás aquí</small>
+</li>
+<li>
+<a href="https://mantework.com" target="_blank" rel="noopener">ManteWork</a>
+</li>
+<li>
+<a href="https://binocular3d.com" target="_blank" rel="noopener">Binocular3D</a>
+</li>
+<li>
+<a href="https://fatalitycheck.com" target="_blank" rel="noopener">FatalityCheck</a>
+</li>
+<li>
+<a href="https://www.ptscheck.com" target="_blank" rel="noopener">PTSCheck</a>
+</li>
+</ul>
+</div>
+<div>
+<h3>Contacto</h3>
+<ul>
+<li>
+<a href="mailto:contacto@invictum.cl">contacto@invictum.cl</a>
+</li>
+<li>
+<a href="tel:+56965945170">+56 9 6594 5170</a>
+</li>
+<li class="here">Chile · Sector minero</li>
+</ul>
+</div>
+</div>
+<div class="legal">
+<span>© 2026 Invictum SPA. Todos los derechos reservados.</span>
+<nav>
+<a href="https://www.invictum.cl/privacidad.html">Privacidad y cookies</a>
+<a href="https://www.invictum.cl/terminos.html">Términos de uso</a>
+<a href="#" onclick="var b=document.getElementById('cookieBanner');if(b){b.classList.add('show')}return false;">Configurar cookies</a>
+</nav>
+</div>
+</div>
 </footer>
+</div>
 
 <script>
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
